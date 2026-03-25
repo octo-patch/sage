@@ -6,5 +6,6 @@ export PINECONE_API_KEY=
 export NVIDIA_API_KEY=
 # Generation LLM
 export ANTHROPIC_API_KEY=
+export MINIMAX_API_KEY=
 # Github issues
 export GITHUB_TOKEN=

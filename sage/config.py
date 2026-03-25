@@ -221,7 +221,7 @@ def add_reranking_args(parser: ArgumentParser) -> Callable:
 
 def add_llm_args(parser: ArgumentParser) -> Callable:
     """Adds language model-related arguments to the parser."""
-    parser.add("--llm-provider", default="ollama", choices=["openai", "anthropic", "ollama"])
+    parser.add("--llm-provider", default="ollama", choices=["openai", "anthropic", "minimax", "ollama"])
     parser.add(
         "--llm-model",
         help="The LLM name. Must be supported by the provider specified via --llm-provider.",
